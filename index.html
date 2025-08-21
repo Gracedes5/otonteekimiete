@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OTONTE | D'Xclusive Baritone</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+    body {
+      background: url(b-gold-trombone.jpeg) no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      line-height: 1.6;
+    }
+    header {
+      background: rgba(10, 10, 10, 0.6);
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 4rem 2rem;
+      text-align: center;
+      backdrop-filter: blur(8px);
+    }
+    header h1 { font-size: 3rem; margin-bottom: 1rem; }
+       h1 {
+    color: #cc9933;
+    }
+    header h1, h1 {
+  font-family: 'EB Garamond','Playfair Display', 'Segoe UI', serif;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg, #ffd700 0%, #cc9933 50%, #f3d111 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 2px 8px rgba(204,153,51,0.3);
+}
+
+
+    header p { font-size: 1.2rem; color: #ccc; }
+    section {
+      padding: 4rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+   .btn, .purchase-btn {
+  background: linear-gradient(90deg,#ffd700,#cc9933);
+  color: #222;
+  font-weight: bold;
+  font-size: 1.2rem;
+  padding: 1rem 2.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(204,153,51,0.2);
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  margin-top: 2rem;
+  transition: background 0.3s;
+}
+.btn:hover, .purchase-btn:hover {
+  background: linear-gradient(90deg,#ffaa00,#ffd700);
+}
+    .popup-form {
+      position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0,0,0,0.8); display: none; justify-content: center;
+      align-items: center; z-index: 10;
+    }
+    .form-box {
+      background: #222; padding: 2rem; border-radius: 10px;
+      width: 90%; max-width: 400px;
+    }
+    .form-box h2 { margin-bottom: 1rem; }
+    .form-box input, .form-box textarea {
+      width: 100%; padding: 0.8rem; margin-bottom: 1rem;
+      border: none; border-radius: 5px;
+    }
+    .form-box button {
+      width: 100%; padding: 1rem; background: #cc9933;
+      border: none; color: #000; font-weight: bold; border-radius: 5px;
+    }
+    .close-btn {
+      position: absolute; top: 20px; right: 30px;
+      font-size: 2rem; color: #fff; cursor: pointer;
+    }
+
+     h2 {
+    color: #ffd700;
+  }
+
+  
+
+    /* Add this for gallery glass effect */
+  .gallery {
+    background: rgba(10, 10, 10, 0.6);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(8px);
+    padding: 4rem 2rem;
+    max-width: 1000px;
+    margin: auto;
+  }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem; margin-top: 1rem;
+    }
+    .gallery-grid img {
+      width: 100%; border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%; height: 0; overflow: hidden;
+      border-radius: 10px; box-shadow: 0 0 15px rgba(0,0,0,0.6);
+    }
+    .video-wrapper iframe {
+      position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+    }
+    footer {
+      text-align: center; padding: 2rem; background: #111;
+      font-size: 0.9rem; color: #aaa;
+    }
+    audio {
+      margin-top: 1rem;
+      width: 100%;
+    }
+    @media (max-width: 600px) {
+  h2 {
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 1rem 0;
+  }
+  p {
+    font-size: 1rem;
+    text-align: center;
+    padding: 0.5rem 0.5rem;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>OTONTE | D'Xclusive Baritone</h1>
+    <p>Baritone | Vocal Artistry | Exclusive Performances</p>
+    <audio controls>
+      <source src="Ol Man River _ Jerome Kern (Otonte Ekimiete).mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <button class="btn" onclick="openForm()">Book Now</button>
+  </header>
+
+  <section class="about">
+    <!-- Add image here -->
+   <img src="Otonte-B..png" alt="Otonte Portrait"
+  style="margin:2rem auto; display:block; width:100%; max-width:2000px; border-radius:10px; box-shadow:0 8px 32px rgba(31,38,135,0.37); border:1px solid rgba(255,255,255,0.18); backdrop-filter:blur(8px);">
+    <h2>About</h2>
+    <br>
+    <p>
+      With a voice both commanding and rich, Otonte Ekimiete is a seasoned baritone known for emotionally resonant performances across classical, operatic, and contemporary stages. His deep tones and expressive delivery create unforgettable experiences, tailored for exclusive events, concerts, and private gatherings.
+    </p>
+    <br>
+    <p>Otonte Ekimiete’s life has been a melody, a harmonious blend of talent, dedication, and opportunity, unfolding from a young age. His vocal journey began unexpectedly, discovered by his headmaster who recognized his gift and promptly installed him as the lead singer for morning hymns at Township State School, Moscow Road in Port Harcourt. This early recognition launched him into the world of choral music. He joined the St. Jude’s C A C Church Choir, singing soprano, a natural fit for his burgeoning voice.
+    High school brought another pivotal moment. Under the tutelage of Precious Omuku and Graham Tobins, leading the Enitonna High School Choir, Otonte blossomed as a soprano soloist, commanding lead roles for years until his voice changed, transitioning smoothly to contralto. His vocal evolution continued under the expert guidance of Samuel Dienye, director of the then Clustered Male Choir, where he honed his skills as a tenor baritone. This mentorship was transformative; it was like a master craftsman polishing a precious gem.
+    A serendipitous encounter with a Dutch couple(Maraike Baekhof) Shell expatriates and music aficionados, provided further invaluable training—months of free vocal coaching, a stroke of incredible luck. Through years of consistent performances, Otonte established himself as a dependable and gifted baritone, sought after for public, private, and church events. His name became synonymous with vocal excellence.
+    </p>
+    <br>
+    <p> His passion for nurturing talent led him to found, direct, and conduct the Port Harcourt Philharmonic Concert Chorus. His impressive academic achievements include a Bachelor’s degree in Music and a Master’s in Music Performance. Adding another layer to his musical prowess, he’s also a skilled trombonist, voice coach, and composer. Truly, Otonte Ekimiete is a multifaceted musical virtuoso, a testament to the power of dedication and a life lived in harmony.
+    </p>
+  </section>
+
+  <section class="bg-gray-100 text-center py-16 px-6">
+  <h2 class="text-3xl font-bold text-gray-900 mb-4">Learn from Otonte's Journey</h2>
+  <br>
+  <p class="text-lg text-gray-700 max-w-2xl mx-auto mb-8">
+    Beyond the music, Otonte shares deep insights, life lessons, and practical skills gained from years of performance and creative expression. 
+    His eBooks are crafted to inspire, equip, and guide you on your own journey to thrive in purpose and creativity.
+  </p>
+  <br>
+  <P>Would you love to begin your own journey to starry heights? Just like Otonte, your voice carries the power to inspire, transform, and be heard too. His eBooks are more than words — they are guides to help you discover your own unique sound, creativity, and start or strengthen your calling.</P>
+
+  <!-- Add this button where you want it to appear, e.g. after the About section or before the footer -->
+<div style="text-align:center; margin: 2rem 0;">
+  <a href="https://your-ebook-store-link.com" target="_blank" class="btn" style="background:linear-gradient(90deg,#ffd700,#cc9933);color:#222;font-weight:bold;font-size:1.2rem;padding:1rem 2.5rem;border-radius:8px;box-shadow:0 4px 16px rgba(204,153,51,0.2);text-decoration:none;">
+    Buy Ebook Now
+  </a>
+</div>
+  </section>
+
+  <section class="media">
+    <h2>Performance Highlights</h2>
+    <br>
+    <ul>
+      <li>🎙 Featured at Abuja Praise Festival 2016</li>
+      <li>🎙 Stage Performer, Baritone – Rivers State Operatic Society – Led by Late Dr. Adams Fiberesima</li>
+      <li>🎙 Stage Performer, Baritone – National Choir and Orchestra – Led by Prof. Laz Ekweme</li>
+      <li>🎼 Founding Member – Baritone, Choral Voices of Port Harcourt –Led by Late C.I.T. Wokoma </li>
+      <li>🌍 Guest Performer, The Warri Choral Society</li>
+      <li>🌍 Guest Performer, The Ibadan Philharmonic Society – Ubong </li>
+       <li>🌍 Guest Performer, The Green Chamber Choral, Warri – Zitu Benafa</li>
+      <li>📺 National Anthem Voiceover, Intl. Broadcast 2023</li>
+      <li>🎙 Featured at Rivers State Carnival 2019 – Precious Omuko</li>
+    </ul>
+  </section>
+
+  <section class="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <img src="Otonte 1.jpg" alt="Description">
+  <!-- Add more images below -->
+  <img src="Otonte 2.jpg" alt="Another Description">
+  <!-- ...existing images... -->
+      <img src="Otonte 3.png" alt="Performance 1">
+      <img src="Otonte 6.jpg" alt="Performance 2">
+      <img src="Otonte 5.jpg" alt="Performance 3">
+      <img src="Otonte-4.png" alt="Performance 4">
+    </div>
+  </section>
+
+  <section class="video">
+    <h2>Watch Performance</h2>
+    <br>
+    <div class="video-wrapper">
+      <iframe src="https://www.youtube.com/embed/Li0w3sBSeNA"
+      title="YouTube video" frameborder="0" allow="accelerometer; autoplay;
+      clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    
+  </section>
+
+  <div class="popup-form" id="contactForm">
+    <span class="close-btn" onclick="closeForm()">&times;</span>
+    <div class="form-box">
+      <h2>Contact / Booking</h2>
+      <form action="#" method="POST">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Message or Booking Details" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Otonte Ekimiete. All rights reserved.
+    <a href="https://phpcc1.cw.center" style="color:#cc9933;text-decoration:underline;" target="_blank">
+    For More Information About Otonte
+  </a>
+  <br>
+  <a href="https://your-ebook-store-link.com" style="color:#ffd700;text-decoration:underline;" target="_blank">
+    Purchase Otonte's Affordable Ebooks – NOW!
+  </a>
+  </footer>
+
+  <script>
+    function openForm() {
+      document.getElementById('contactForm').style.display = 'flex';
+    }
+    function closeForm() {
+      document.getElementById('contactForm').style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>
